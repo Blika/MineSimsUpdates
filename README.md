@@ -1,0 +1,2 @@
+# MineSimsUpdates
+auto updates
